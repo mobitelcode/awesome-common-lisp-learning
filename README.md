@@ -58,6 +58,7 @@ You can run a Lisp implementation directly, but an editing environment makes the
   - [Stack Overflow on CLtL2](https://stackoverflow.com/questions/108537/what-are-the-main-differences-between-cltl2-and-ansi-cl) - Some recommend using CLtL2 for insight and inspiration, but to use the CLHS when programming.
   - [A list of differences between CLtL2 and the ANSI Common Lisp specification.](http://linuxfinances.info/info/commonlisp.html#AEN9679)
   - [Chapter 28](https://www.cs.cmu.edu/Groups/AI/html/cltl/clm/node260.html#SECTION003200000000000000000) - Covers the Common Lisp Object System.
+  - [An annotated Lisp bibliography by Simon Dobson](https://simondobson.org/development/annotated-lisp-bibliography/) - A categorized list of resources from style guides to implementation techniques and more.
 
 ## Online Books
 These books that are freely accessible online, arranged roughly in order from basic to advanced:
